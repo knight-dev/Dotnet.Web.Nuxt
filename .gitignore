@@ -4,6 +4,7 @@
 ## Get latest from `dotnet new gitignore`
 
 # dotenv files
+.env
 
 # User-specific files
 *.rsuser
@@ -382,6 +383,11 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 *.code-workspace
 
 # Local History for Visual Studio Code
@@ -498,6 +504,8 @@ logs
 .idea
 
 # Local env files
+.env
+.env.*
 !.env.example
 
 # App
@@ -507,7 +515,3 @@ proxy-paths.json
 *.pem
 *.key
 .cert.name
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
